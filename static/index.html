@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GlowQueue | Get your token</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="client">
+  <header class="site-header">
+    <a class="brand" href="/">GlowQueue</a>
+    <a class="nav-link" href="/staff.html">Staff view</a>
+  </header>
+
+  <main class="container">
+    <section class="card" id="request-card" aria-labelledby="page-title">
+      <h1 id="page-title">Get your token</h1>
+      <p class="lead">Choose a service and see how long you will wait.</p>
+
+      <form id="token-form" novalidate>
+        <div class="field">
+          <label for="client-name">Your name</label>
+          <input id="client-name" name="client_name" type="text"
+                 autocomplete="given-name" maxlength="80" placeholder="e.g. Sara">
+        </div>
+
+        <fieldset class="field">
+          <legend>Service</legend>
+          <div id="service-list" class="service-list">
+            <p class="muted">Loading services…</p>
+          </div>
+        </fieldset>
+
+        <p id="error" class="error" role="alert" hidden></p>
+
+        <button id="submit-btn" class="btn" type="submit">Get my token</button>
+      </form>
+    </section>
+
+    <section id="ticket-card" hidden aria-live="polite">
+      <article class="ticket">
+        <div class="ticket-top">
+          <p class="ticket-label">Your token</p>
+          <p id="ticket-number" class="ticket-number" tabindex="-1"></p>
+          <p id="ticket-name" class="ticket-name"></p>
+        </div>
+        <div class="ticket-tear" aria-hidden="true"></div>
+        <div class="ticket-bottom">
+          <p class="ticket-label">Estimated wait</p>
+          <p id="ticket-wait" class="ticket-wait"></p>
+          <p id="ticket-service" class="muted"></p>
+        </div>
+      </article>
+      <button id="new-token" class="btn btn-ghost" type="button">Get another token</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
