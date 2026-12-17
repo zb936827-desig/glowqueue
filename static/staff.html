@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GlowQueue | Staff</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="staff">
+  <header class="site-header">
+    <a class="brand" href="/">GlowQueue</a>
+    <a class="nav-link" href="/">Client page</a>
+  </header>
+
+  <main class="container">
+    <section class="card" aria-labelledby="page-title">
+      <h1 id="page-title">Waiting clients</h1>
+      <p id="summary" class="lead">Loading the queue…</p>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <ol id="queue-list" class="queue-list"></ol>
+
+      <p id="updated" class="muted small">Refreshes every 10 seconds.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
